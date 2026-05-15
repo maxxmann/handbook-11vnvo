@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maxxmann.github.io/handbook-11vnvo/sitemap.xml
